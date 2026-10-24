@@ -1,5 +1,9 @@
 ### Resource:
 - https://www.youtube.com/watch?v=i_LwzRVP7bg
+- https://www.youtube.com/watch?v=HZGCoVF3YvM
+- https://www.youtube.com/watch?v=3dhcmeOTZ_Q
+- https://www.youtube.com/watch?v=EKm0spFxFG4
+- https://www.youtube.com/watch?v=72AHKztZN44
 
 
 ### Topics:
@@ -9,15 +13,13 @@
     - Training Data
         - Scale
     - Test Data
+    - Metrics
+        - Precision - Relevance
+        - Recall - Groundedness
+        - Accuracy - Correctness
 - KNN
     - Classification
     - Cluster Size for Classification
-
-- Metrics
-    - Precision - Relevance
-    - Recall - Groundedness
-    - Accuracy - Correctness
-
 - Bayes Theorem 
     - P(H|E) / P(E|H) = P(H) / P(E)
     - Information flow is birectional: E -> H and H -> E
@@ -64,18 +66,23 @@
 - MAP
     - Maximum A Posteriori
     - Argmax P(C) × ∏ P(Xᵢ|C) among all values if i
+- Regression
+    - Linear
+        - f(x) = mx + b [Linear Function]
+        - Useful in Smooth Classfication
+    - Logistic
+        - f(x) = L / (1 + e^(-kx + b)) [Sigmoid Function]
+        - Useful in Discrete Classfication
+    - Combination
+        - f(x) = g(x), x <= a and h(x),  x > a where g(x) is linear and h(x) is sigmoid function
+        - Useful for Smooth and Discrete Classfication Combined
+    - Other Terms:
+        - Residuals : Y Distance between Predicted Data Point and Actual Data Point
+        - Loss Function : Sum of all the areas of squares made from those Y Distances (Residuals) as their side
+- Gradient Fescent 
+    - NOT DONE. READ https://www.youtube.com/watch?v=QoK1nNAURw4
 
-Clustering:
-- Recursively Tile/Mine the Vector Space 
-- Classify Vector Points into Classes/Categories/Clsuters using below methods:
-    - Distance Formula
-    - Cosine Similarity
-    - Navie Bayesian Theorem
-- Having a Max Threshold to Prevent Overfitting (Too Less Contextuatlization, Too More Generalization) [Vector Regualarization]
-
-
-
-Note:
+### Note:
 - Intelligence
     - Data [x, y]
     - Algorithm [ f ]
@@ -84,3 +91,10 @@ Note:
     - Ability to take decision on Everything with Exactness is Intelligence
     - P (Y | X) should be close 1 for more intelligence
     - X is Pre and Y is Post
+- Clustering:
+    - Recursively Tile/Mine the Vector Space 
+    - Classify Vector Points into Classes/Categories/Clsuters using below methods:
+        - Distance Formula
+        - Cosine Similarity
+        - Navie Bayesian Theorem
+    - Having a Max Threshold to Prevent Overfitting (Too Less Contextuatlization, Too More Generalization) [Vector Regualarization]
